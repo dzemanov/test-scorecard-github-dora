@@ -1,6 +1,6 @@
 # Test PR for deployment testing
 
-- kind: deployment
-- run_id: 47514732052
+- kind: intermediary-1
+- run_id: 48342699196
 - run_attempt: 1
-- created_at: 2026-12-05T11:43:43Z
+- created_at: 2026-12-09T15:56:50Z
