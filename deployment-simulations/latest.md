@@ -16,3 +16,7 @@
 - intermediary_update_number: 3
 - intermediary_update_interval_seconds: 30
 - intermediary_update_at: 2026-12-29T10:34:24Z
+
+- intermediary_update_number: 4
+- intermediary_update_interval_seconds: 30
+- intermediary_update_at: 2026-12-29T10:34:56Z
